@@ -1,0 +1,1 @@
+![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/home%20page.png)
