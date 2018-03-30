@@ -46,7 +46,7 @@
 | title | string      | not null |
 | project_id | integer        | not null, foreign_key      |
 
-# rewards table
+# readings table
 
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
