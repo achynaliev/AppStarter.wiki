@@ -91,7 +91,7 @@
 # LOGIN PAGE
 ![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/login.png)
 
-### /#singup
+### /#signup
 
 * NavBar
   * explore link
