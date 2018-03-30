@@ -73,7 +73,7 @@
   * sing up link
 * footer
 
-### /#singup
+### /#signup
 
 * NavBar
   * explore link
