@@ -43,6 +43,12 @@
     * list of rewards
 * footer
 
+# PROJECT EXPLORATION PAGE
+![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/explore.png)
+
+# USER PROFILE PAGE
+![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/user_profile.png)
+
 # PROJECT CREATION PAGE
 ![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/project_creation.png)
 
