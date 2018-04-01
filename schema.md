@@ -19,11 +19,12 @@
 | title      | string        | not null |
 | short_description  | text        | not null|
 | full_description | string      | not null |
-| funding_amount | integer        | not null         |
+| funding_goal | integer        | not null         |
 | funding_end_date  | datetime        | not null|
+| total_funded | integer        |         |
 | category | string      | not null |
-| image_url | string        | not null         |
-| video_url | string        | not null         |
+| image_url | string        |          |
+| video_url | string        |         |
 | user_id | integer        | not null, foreign_key         |
 | created_at | datetime      |   not null               |
 | updated_at | datetime      |   not null               |
