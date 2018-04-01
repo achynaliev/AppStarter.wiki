@@ -35,7 +35,6 @@
 | ------------- |:-------------:| --------                 |
 | id            | integer       | not null, primary_key    |
 | user_id      | integer        | not null, foreign_key |
-| project_id  | integer        | not null, foreign_key|
 | reward_id | integer      | not null, foreign_key|
 
 # rewards table
@@ -43,7 +42,7 @@
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
 | id            | integer       | not null, primary_key    |
-| amount      | integer        | not null |
+| pledge_amount | integer        | not null |
 | description  | string        | not null|
 | title | string      | not null |
 | project_id | integer        | not null, foreign_key      |
