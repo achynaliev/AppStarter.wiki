@@ -9,4 +9,4 @@ Welcome to the AppStarter wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Wireframes and Component Hierarchy](wireframes)
