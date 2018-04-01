@@ -8,5 +8,4 @@ Welcome to the AppStarter wiki!
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
 + [Wireframes and Component Hierarchy](wireframes-and-component-hierarchy)
