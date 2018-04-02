@@ -11,6 +11,9 @@
 | created_at | datetime      |   not null               |
 | updated_at | datetime      |   not null               |
 
++ index on username, unique: true
++ index on email, unique: true
+
 # projects
 
 | col_name      | data_type     | details                  |
@@ -27,6 +30,9 @@
 | created_at | datetime      |   not null               |
 | updated_at | datetime      |   not null               |
 
++ user_id references users
++ index on user_id
+
 # backings
 
 | col_name      | data_type     | details                  |
@@ -34,6 +40,9 @@
 | id            | integer       | not null, primary_key    |
 | user_id      | integer        | not null, foreign_key, indexed |
 | reward_id | integer      | not null, foreign_key, indexed |
+
++ user_id references users
++ reward_id references rewards
 
 # rewards
 
@@ -45,6 +54,9 @@
 | title | string      | not null |
 | project_id | integer        | not null, foreign_key, indexed|
 
++ project_id references projects
++ index on project_id
+
 # categories
 
 | col_name      | data_type     | details                  |
@@ -54,11 +66,16 @@
 
 # project_categories
 
+
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
 | id            | integer       | not null, primary_key    |
 | project_id    | integer        | not null, foreign_key, indexed |
 | category_id | integer | not null, foreign_key, indexed |
+
++ project_id references projects
++ category_id references categories
++ index on the combination of project_id and category_id
 
 ## User associations
 
@@ -112,3 +129,6 @@
 | id            | integer       | not null, primary_key    |
 | user_id      | integer        | not null, foreign_key |
 | category_id  | integer        | not null, foreign_key|
+
++ user_id references users
++ category_id references categories
