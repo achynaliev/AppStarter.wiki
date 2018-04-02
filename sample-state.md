@@ -1,3 +1,3 @@
 ### SAMPLE STATE
 
-![samplestate](https://github.com/achynaliev/AppStarter/blob/master/wireframes/sample_state.png)
+![samplestate](https://github.com/achynaliev/AppStarter/blob/master/wireframes/sampleState.png)
