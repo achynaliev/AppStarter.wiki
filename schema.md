@@ -1,4 +1,4 @@
-# users table
+# users
 
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
@@ -11,33 +11,31 @@
 | created_at | datetime      |   not null               |
 | updated_at | datetime      |   not null               |
 
-# projects table
+# projects
 
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
 | id            | integer       | not null, primary_key    |
 | title      | string        | not null |
-| short_description  | text        | not null|
-| full_description | string      | not null |
+| short_description  | string        | not null|
+| full_description | text      | not null |
 | funding_goal | integer        | not null         |
 | funding_end_date  | datetime        | not null|
-| total_funded | integer        |         |
-| category | string      | not null |
 | image_url | string        |          |
 | video_url | string        |         |
-| user_id | integer        | not null, foreign_key         |
+| user_id | integer        | not null, foreign_key, indexed        |
 | created_at | datetime      |   not null               |
 | updated_at | datetime      |   not null               |
 
-# backings table
+# backings
 
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
 | id            | integer       | not null, primary_key    |
-| user_id      | integer        | not null, foreign_key |
-| reward_id | integer      | not null, foreign_key|
+| user_id      | integer        | not null, foreign_key, indexed |
+| reward_id | integer      | not null, foreign_key, indexed |
 
-# rewards table
+# rewards
 
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
@@ -45,31 +43,22 @@
 | pledge_amount | integer        | not null |
 | description  | string        | not null|
 | title | string      | not null |
-| project_id | integer        | not null, foreign_key      |
+| project_id | integer        | not null, foreign_key, indexed|
 
-# readings table
-
-| col_name      | data_type     | details                  |
-| ------------- |:-------------:| --------                 |
-| id            | integer       | not null, primary_key    |
-| image_url      | string        | not null |
-| link_url  | string        | not null|
-| category  | string        | not null|
-
-# recommendations table
-
-| col_name      | data_type     | details                  |
-| ------------- |:-------------:| --------                 |
-| id            | integer       | not null, primary_key    |
-| user_id      | integer        | not null, foreign_key |
-| category_id  | integer        | not null, foreign_key|
-
-# category table
+# categories
 
 | col_name      | data_type     | details                  |
 | ------------- |:-------------:| --------                 |
 | id            | integer       | not null, primary_key    |
 | name      | string        | not null, unique |
+
+# project_categories
+
+| col_name      | data_type     | details                  |
+| ------------- |:-------------:| --------                 |
+| id            | integer       | not null, primary_key    |
+| project_id    | integer        | not null, foreign_key, indexed |
+| category_id | integer | not null, foreign_key, indexed |
 
 ## User associations
 
@@ -84,6 +73,7 @@
 ### has_many backings
 ### has_many rewards
 ### has_many backers through backings
+### has_one category through project_categories
 
 ## Backings associations
 
@@ -91,6 +81,29 @@
 ### belongs_to rewards
 ### has_one project through rewards
 
+## Categories associations
+
+### has_many projects through project_categories
+
 ## Rewards associations
 
 ### belongs_to project
+
+# bonus
+
+# readings
+
+| col_name      | data_type     | details                  |
+| ------------- |:-------------:| --------                 |
+| id            | integer       | not null, primary_key    |
+| image_url      | string        | not null |
+| link_url  | string        | not null|
+| category  | string        | not null|
+
+# recommendations
+
+| col_name      | data_type     | details                  |
+| ------------- |:-------------:| --------                 |
+| id            | integer       | not null, primary_key    |
+| user_id      | integer        | not null, foreign_key |
+| category_id  | integer        | not null, foreign_key|
