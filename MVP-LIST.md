@@ -16,5 +16,8 @@
 + users can search for projects
 + users can search for creators
 ### 7. Categories / Discover feature ( 1.5 days, 04/09/2018 - 04/10/2018)
+
+## BONUS
+
 ### 8. Likes ( 1 day, 04/10/2018 - 04/11/2018)
 ### 9. Credit card payments ( 1 day, 04/11/2018 - 04/12/2018 )
