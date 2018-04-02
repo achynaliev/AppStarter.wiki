@@ -63,26 +63,7 @@
 * load more button
 * footer
 
-# USER PROFILE PAGE
-![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/user_profile.png)
 
-### /#users/:id  user profile page
-
-* NavBar
-  * explore link
-  * start project
-  * user/authentication
-  * search
-* link to edit user
-* user image
-* ul
-  * backed projects
-  * created projects
-  * about
-* list of projects 
-  * image
-  * project information
-* footer
 
 # PROJECT CREATION PAGE
 ![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/project_creation.png)
@@ -146,4 +127,27 @@
   * password input
   * login button
   * demo login
+* footer
+
+# BONUS
+
+# USER PROFILE PAGE
+![image](https://github.com/achynaliev/AppStarter/blob/master/wireframes/user_profile.png)
+
+### /#users/:id  user profile page
+
+* NavBar
+  * explore link
+  * start project
+  * user/authentication
+  * search
+* link to edit user
+* user image
+* ul
+  * backed projects
+  * created projects
+  * about
+* list of projects 
+  * image
+  * project information
 * footer
