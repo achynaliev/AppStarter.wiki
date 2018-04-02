@@ -1,6 +1,6 @@
 # **MVP List**
 
-## AppStarter is a clone of Kickstarter, application that allows users to create a new project to get funding and startup their dreams. Users can also back projects that they like for different types of rewards.
+###  AppStarter is a clone of Kickstarter, application that allows users to create a new project to get funding and startup their dreams. Users can also back projects that they like for different types of rewards.
  
 ###  1. New account creation, login, and guest/demo login (1 day)
 ### 2. A production README ( 0.5 days)
