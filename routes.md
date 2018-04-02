@@ -4,50 +4,50 @@
 
 # FRONTEND ROUTES
 
-+ /
-+ /#/signin
-+ /#/signup
-+ /#/project/new
-+ /#/project/:id
-+ /#/explore
++ / - Home page
++ /#/signin - user login page
++ /#/signup - user sign up page
++ /#/project/new - project creation page
++ /#/project/:id - project view page
++ /#/explore - project discover page
 
 # BACKEND ROUTES/API
 
 ### USERS
-+ /api/user  POST
++ /api/user  POST - creating a new user
 
 ### SESSION
-+ /api/session DELETE
-+ /api/session POST
++ /api/session DELETE - logging out user
++ /api/session POST - logging in user
 
 ### PROJECTS
-+ /api/projects GET
-+ /api/projects/:id GET
-+ /api/project POST
-+ /api/projects/:id PATCH
++ /api/projects GET - getting projects
++ /api/projects/:id GET - getting project by id
++ /api/project POST - creating a new project
++ /api/projects/:id PATCH - editing a project
 
 ### REWARDS
-+ /api/rewards/:id GET
-+ /api/rewards POST
++ /api/rewards/:id GET - getting a reward
++ /api/rewards POST - creating a reward
 
 ### BACKINGS
 
-+ /api/backings POST
++ /api/backings POST - backing a project
 
 # BONUS
 
 # BACKEND ROUTES/API
 
 ### USERS
-+ /api/user/:id  GET
++ /api/user/:id  GET - getting a specific user
 
 ### RECOMMENDED
-+ /api/recommended GET
-+ /api/recommended POST
++ /api/recommended GET - get recommendation for user
++ /api/recommended POST - register users visits of project view pages
 
 ### READINGS
-+ /api/readings GET
++ /api/readings GET - get readings
 
 # FRONTEND ROUTES
 
-+ /#/users/:id
++ /#/users/:id - user profile page
