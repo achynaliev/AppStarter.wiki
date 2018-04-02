@@ -1,6 +1,6 @@
 Welcome to the AppStarter wiki!
 
-**#AppStarter Design Documents**
+**AppStarter Design Documents**
 
 [Appstarter heroku]() (this link does not work yet :P)
 
