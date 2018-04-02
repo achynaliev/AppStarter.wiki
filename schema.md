@@ -73,7 +73,7 @@
 ### has_many backings
 ### has_many rewards
 ### has_many backers through backings
-### has_one category through project_categories
+### has_many categories through project_categories
 
 ## Backings associations
 
@@ -84,6 +84,11 @@
 ## Categories associations
 
 ### has_many projects through project_categories
+
+## project_categories
+
+### belongs_to project
+### belongs_to category
 
 ## Rewards associations
 
