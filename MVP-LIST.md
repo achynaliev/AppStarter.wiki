@@ -6,16 +6,20 @@
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
 + Users can't use certain features without logging in (creating a project)
-### 2. A production README ( 0.5 days, 04/12/2018 )
-### 3. Hosting on Heroku ( 0.5 days, 04/04/2018)
-### 4. Projects ( 1.5 days, 04/04/2018 - 04/05/2018 )
+### 2. Hosting on Heroku ( 0.5 days, 04/04/2018)
+### 3. Projects ( 1.5 days, 04/04/2018 - 04/05/2018 )
 + projects can be viewed by everyone
-+ projects can backed by AppStarter users
-### 5. Backing projects & rewards ( 1.5 days, 04/06/2018 - 04/07/2018)
-### 6. Search ( 1.5 days, 04/07/2018 - 04/08/2018)
++ projects can be backed by AppStarter users
+### 4. Backing projects & rewards ( 1.5 days, 04/06/2018 - 04/07/2018)
++ AppStarter users can back projects and get rewards
++ Project can have multiple reward types
+### 5. Search ( 1.5 days, 04/07/2018 - 04/08/2018)
 + users can search for projects
 + users can search for creators
-### 7. Categories / Discover feature ( 1.5 days, 04/09/2018 - 04/10/2018)
+### 6. Categories / Discover feature ( 1.5 days, 04/09/2018 - 04/10/2018)
++ users can discover projects by category
+### 7. A production README ( 0.5 days, 04/12/2018 )
+
 
 ## BONUS
 
