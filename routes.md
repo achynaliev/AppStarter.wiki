@@ -34,6 +34,7 @@
 
 ### BACKINGS
 + /api/backings POST - backing a project
++ /api/backings/:id DELETE - cancel backing
 
 ### CATEGORIES
 + /api/categories GET - getting list of categories
