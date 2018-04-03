@@ -22,7 +22,10 @@
         imageUrl: "ulr",
         rewardsId: [1,2,3],
         categories: [1,2],
-        backedByCurrentUser: true
+        backedByCurrentUser: true,
+        fundingGoal: 1000,
+        totalFunded: 500,
+        endDate: 10/10/2018
       },
       "2": {
         id: 1,
