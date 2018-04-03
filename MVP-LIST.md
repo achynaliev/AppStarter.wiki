@@ -8,10 +8,11 @@
 + Users can't use certain features without logging in (creating a project)
 ### 2. Hosting on Heroku ( 0.5 days, 04/04/2018)
 ### 3. Projects ( 1.5 days, 04/04/2018 - 04/05/2018 )
-+ projects can be viewed by everyone
-+ projects can be backed by AppStarter users
++ projects can be viewed by everyone (READ - index, READ - show)
++ projects can be created and edited by users (CREATE, UPDATE)
 ### 4. Backing projects & rewards ( 1.5 days, 04/06/2018 - 04/07/2018)
-+ AppStarter users can back projects and get rewards
++ AppStarter users can back projects and get rewards (CREATE)
++ Users can cancel a backing (DELETE)
 + Project can have multiple reward types
 ### 5. Search ( 1.5 days, 04/07/2018 - 04/08/2018)
 + users can search for projects
