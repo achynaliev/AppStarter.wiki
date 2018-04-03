@@ -20,7 +20,7 @@
 + /api/session POST - logging in user
 
 ### SEARCH
-+ /api/projects/search GET
++ /api/projects/search GET - searching for projects
 
 ### PROJECTS
 + /api/projects GET - getting projects
