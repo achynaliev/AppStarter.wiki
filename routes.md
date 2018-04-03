@@ -1,5 +1,4 @@
 # HTML
-
 + /   StaticPagesController#root GET
 
 # FRONTEND ROUTES
@@ -20,6 +19,9 @@
 + /api/session DELETE - logging out user
 + /api/session POST - logging in user
 
+### SEARCH
++ /api/projects/search GET
+
 ### PROJECTS
 + /api/projects GET - getting projects
 + /api/projects/:id GET - getting project by id
@@ -31,7 +33,6 @@
 + /api/rewards POST - creating a reward
 
 ### BACKINGS
-
 + /api/backings POST - backing a project
 
 # BONUS
