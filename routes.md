@@ -35,6 +35,9 @@
 ### BACKINGS
 + /api/backings POST - backing a project
 
+### CATEGORIES
++ /api/categories GET - getting list of categories
+
 # BONUS
 
 # BACKEND ROUTES/API
