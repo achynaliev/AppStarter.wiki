@@ -40,7 +40,9 @@
 | id            | integer       | not null, primary_key    |
 | user_id      | integer        | not null, foreign_key, indexed |
 | reward_id | integer      | not null, foreign_key, indexed |
+| project_id | integer      | not null, foreign_key, indexed |
 
++ project_id references projects
 + user_id references users
 + reward_id references rewards
 
@@ -52,10 +54,7 @@
 | pledge_amount | integer        | not null |
 | description  | string        | not null|
 | title | string      | not null |
-| project_id | integer        | not null, foreign_key, indexed|
 
-+ project_id references projects
-+ index on project_id
 
 # categories
 
